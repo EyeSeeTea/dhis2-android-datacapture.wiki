@@ -10,18 +10,53 @@ Here we will describe the API calls the app is doing against the server
   [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#login)
 
   </dd>
-  <dd>2. Pull calls
+  <dd>2. Pull
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#first-pull-starts-after-the-login)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#pull-organisation-units-and-dataset-list)
 
   </dd>
 </dl>
 
 <dl>
   <dt>Actions</dt>
-  <dd>* Example
+  <dd>* Open new dataset
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#Example)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#open-new-dataset)
+
+</dd>
+  <dd>* Save and push dataset
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#save-and-push-dataset)
+
+</dd>
+</dd>
+  <dd>* First click or sync profile
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#first-click-on-profile-or-click-on-profile-sync-button)
+
+</dd>
+</dd>
+  <dd>* Save profile
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#save-profile)
+
+</dd>
+</dd>
+  <dd>* Sync dashboard
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#sync-dashboard)
+
+</dd>
+</dd>
+  <dd>* Reopen app
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#reopen-app)
+
+</dd>
+</dd>
+  <dd>* Post offline datasets:
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#post-offline-datasets)
 
 </dd>
 </dl>
@@ -31,8 +66,6 @@ Here we will describe the API calls the app is doing against the server
 # Login:
 
 https://play.dhis2.org/android-previous1/api/me/user-account
-
-# First pull (starts after the login):
 
 https://play.dhis2.org/android-previous1/api/system/info/
 
@@ -78,7 +111,7 @@ Dataset uid: BfMAe6Itzgt
 
  https://play.dhis2.org/android-previous1/api/system/info/
 
-# Save an push dataset.
+# Save and push dataset.
 
 Method: post
 
@@ -714,7 +747,7 @@ Body:
 
  https://play.dhis2.org/android-previous1/api/system/info/
 
-# sync dashboard:
+# Sync dashboard:
 
 re-pull orgunits, datasets and optionsets
 
