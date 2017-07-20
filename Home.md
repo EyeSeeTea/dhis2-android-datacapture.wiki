@@ -714,6 +714,12 @@ Body:
 
  https://play.dhis2.org/android-previous1/api/system/info/
 
+# sync dashboard:
+
+re-pull orgunits, datasets and optionsets
+
+Repeat this block of calls:
+  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#pull-organisation-units-and-dataset-list)
 
 # Reopen app:
 
