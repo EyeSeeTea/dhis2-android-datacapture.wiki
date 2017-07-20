@@ -720,7 +720,7 @@ Body:
 re-pull orgunits, datasets and optionsets
 
 Repeat this block of calls:
-  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#Pull_organisation_units_and_dataset_list)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#pull-organisation-units-and-dataset-list)
 
 
 # Post offline datasets:
