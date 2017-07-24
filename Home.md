@@ -73,15 +73,14 @@ https://play.dhis2.org/android-previous1/api/system/info/
 
 https://play.dhis2.org/android-previous1/api/me/assignedDataSets
 
-Loop the datasets (reemplace pBOMPrpg1QX by the current dataset uid):
+for each datasets (replace pBOMPrpg1QX by the current dataset uid):
 
 https://play.dhis2.org/android-previous1/api/dataSets/pBOMPrpg1QX?fields=fieldCombinationRequired,compulsoryDataElementOperands[categoryOptionCombo,dataElement[id]],categoryCombo[id,categoryOptionCombos],dataSetElements[dataElement,categoryCombo[id,categoryOptionCombos]],sections[name,categoryCombos[categoryOptionCombos]]
 
 Pull optionsets
 
-params
-
-optionset uid: SokRAajDrRz
+Example optionSet uid: SokRAajDrRz 
+ 
 
 https://play.dhis2.org/android-previous1/api/optionSets/SokRAajDrRz?fields=id,name,created,lastUpdated,externalAccess,version,options[id,name,code,created,lastUpdated]
 
@@ -89,23 +88,19 @@ https://play.dhis2.org/android-previous1/api/optionSets/SokRAajDrRz?fields=id,na
 
 
 
-# Open new dataset:
+# Open new dataset: 
 
-Params:
+Example Dataset uid: BfMAe6Itzgt
 
-Dataset uid: BfMAe6Itzgt
+Example orgunit uid: O6uvpzGd5pu
 
-orgunit uid: O6uvpzGd5pu
-
-selected period: 201706
+Example period: 201706 
 
 https://play.dhis2.org/android-previous1/api/dataSets/BfMAe6Itzgt/form?ou=O6uvpzGd5pu&pe=201706
 
-Pull dataset metadata:
+Pull dataset metadata: 
 
-Params:
-
-Dataset uid: BfMAe6Itzgt
+Example Dataset uid: BfMAe6Itzgt 
 
  https://play.dhis2.org/android-previous1/api/dataSets/BfMAe6Itzgt?fields=fieldCombinationRequired,compulsoryDataElementOperands[categoryOptionCombo,dataElement[id]],categoryCombo[id,categoryOptionCombos],dataSetElements[dataElement,categoryCombo[id,categoryOptionCombos]],sections[name,categoryCombos[categoryOptionCombos]]
 
@@ -117,7 +112,7 @@ Method: post
 
 Url: https://play.dhis2.org/android-previous1/api/dataValueSets
 
-The body is the dataset with all the datavalues, includes the empty or not edited datavalues.
+The body is the dataset with all the data values, includes the empty or not edited data values.
 
 Body: 
 ```
