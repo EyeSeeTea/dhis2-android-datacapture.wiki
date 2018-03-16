@@ -38,7 +38,7 @@ Here we will describe the API calls the app is doing against the server
 </dd>
   <dd>* Save profile
 
-  Blocking level: Medium (app show a progressbar, number of calls:1, server time response: fast)
+  Blocking level: Medium (app shown a progressbar, number of calls:1)
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#save-profile)
 
