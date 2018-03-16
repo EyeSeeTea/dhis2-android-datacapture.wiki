@@ -45,7 +45,7 @@ Here we will describe the API calls the app is doing against the server
   <dd>* Save profile
 
 
-  Blocking level: High(app shown a progressbar, number of calls:1)
+  Blocking level: None(app shown a progressbar, number of calls:1)
 
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#save-profile)
@@ -73,7 +73,7 @@ Here we will describe the API calls the app is doing against the server
   <dd>* Post offline datasets:
 
 
-  Blocking level: None<, but the fragment is restarted on finish (app shown a progressbar,
+  Blocking level: None, but the fragment is restarted on finish (app shown a progressbar,
  number of calls:3 + one for each dataset)
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#post-offline-datasets)
