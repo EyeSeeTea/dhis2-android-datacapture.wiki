@@ -21,10 +21,14 @@ Here we will describe the API calls the app is doing against the server
   <dt>Actions</dt>
   <dd>* Open new dataset
 
+  Blocking level: High(app shown a progressbar, number of calls:5)
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#open-new-dataset)
 
 </dd>
   <dd>* Save and push dataset
+
+  Blocking level: None
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#save-and-push-dataset)
 
@@ -32,13 +36,17 @@ Here we will describe the API calls the app is doing against the server
 </dd>
   <dd>* First click or sync profile
 
+  Blocking level: High(app shown a progressbar, number of calls:1)
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#first-click-on-profile-or-click-on-profile-sync-button)
 
 </dd>
 </dd>
   <dd>* Save profile
 
-  Blocking level: Medium (app shown a progressbar, number of calls:1)
+
+  Blocking level: High(app shown a progressbar, number of calls:1)
+
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#save-profile)
 
@@ -46,17 +54,27 @@ Here we will describe the API calls the app is doing against the server
 </dd>
   <dd>* Sync dashboard
 
+  Blocking level: None, but the fragment is restarted on finish (app shown a progressbar,
+ number of calls:3 + one for each dataset)
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#sync-dashboard)
 
 </dd>
 </dd>
   <dd>* Reopen app
 
+  Blocking level: None, but the fragment is restarted on finish (app shown a progressbar,
+ number of calls:3 + one for each dataset)
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#reopen-app)
 
 </dd>
 </dd>
   <dd>* Post offline datasets:
+
+
+  Blocking level: None<, but the fragment is restarted on finish (app shown a progressbar,
+ number of calls:3 + one for each dataset)
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#post-offline-datasets)
 
